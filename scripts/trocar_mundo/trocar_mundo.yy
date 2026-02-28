@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"trocar_mundo",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"trocar_mundo",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
